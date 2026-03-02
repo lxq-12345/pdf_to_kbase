@@ -1,0 +1,2083 @@
+
+ 
+
+ 
+
+06 2024-04-08
+
+
+
+ ©  2024   
+
+ 
+   
+ 
+
+
+
+ 
+
+ 518129 https://e.huawei.com
+
+ 06 (2024-04-08)
+
+ © 
+
+i
+
+
+ "" https://support.huawei.com/ecolumnsweb/zh/warranty-policy
+ "" https://www.huawei.com/cn/psirt/vul-response-process  https://securitybulletin.huawei.com/enterprise/cn/security-advisory
+ ""  https://support.huawei.com/enterprise/zh/bulletins-service/ENEWS2000015766
+(EULA)   https://e.huawei.com/cn/about/eula
+ ""  https://support.huawei.com/enterprise/zh/bulletins-website/ENEWS2000017760
+
+ 06 (2024-04-08)
+
+ © 
+
+ii
+
+  
+
+
+
+
+
+
+
+Arm 
+
+
+
+     
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+  ""
+ "" 
+
+ 06 (2024-04-08)
+
+ © 
+
+iii
+
+  
+
+
+
+
+
+ 
+
+ 06
+
+ 2024-04-08
+
+05
+
+2023-12-29
+
+04
+
+2022-09-01
+
+03
+
+2021-08-12
+
+02
+
+2021-06-21
+
+01
+
+2020-11-06
+
+
+ RAIDSP686C&SP186 OS
+ 6.Firmware iDriver
+ 6.Firmware
+ 8.6 Linux 
+ 4.1.2.1 SPCR
+
+
+ 06 (2024-04-08)
+
+ © 
+
+iv
+
+  
+
+
+
+
+
+................................................................................................................................................ iii
+1 ..............................................................................................................................................1
+2 ...................................................................................................................................... 2
+3 .............................................................................................................................. 3
+4 Smart Provisioning ..................................................................................................6
+4.1 ...................................................................................................................................................................................... 6 4.1.1  OS ......................................................................................................................................................... 6 4.1.2 BIOS ................................................................................................................................................................................ 7 4.1.2.1  SPCR ...................................................................................................................................................................7 4.1.2.2  BIOS .................................................................................................................................. 11 4.2  OS..................................................................................................................................................................................... 20
+5 ....................................................................................................................................21
+5.1 ................................................................................................................................................................................... 21 5.1.1  OS ...................................................................................................................................................... 21 5.1.2  RAID ........................................................................................................................................................... 21 5.1.3 BIOS .............................................................................................................................................................................. 22 5.1.3.1  SPCR ................................................................................................................................................................ 22 5.1.3.2  BIOS .................................................................................................................................. 25 5.2  OS..................................................................................................................................................................................... 34
+6  Firmware..............................................................................................51
+6.1 ................................................................................................................................................................................... 51 6.2  Linux OS  Firmware .................................................................................................................53 6.3  Linux OS .................................................................................................................................................. 55 6.4  Firmware........................................................................................................................................................................ 58
+7 ....................................................................................................................................59
+7.1 ...................................................................................................................................................................... 59 7.2  VGA ......................................................................................................................................59 7.3 ...........................................................................................................................................................................60 7.4 ...................................................................................................................................................................... 61 7.4.1 V549  iBMC......................................................................................................... 61
+
+ 06 (2024-04-08)
+
+ © 
+
+v
+
+  
+
+
+
+7.4.2 V561  iBMC  V3.01.00.00  iBMC.......................................... 64 7.5  WinSCP ......................................................................................................................................................... 68 7.6 ..................................................................................................................................................... 69
+8  OS ............................................................................................................................ 71
+8.1 .................................................................................................................................................................. 71 8.1.1 ................................................................................................................................................................................ 71 8.1.2  kdump........................................................................................................................................................ 72 8.2 ............................................................................................................................................................. 72 8.3  Linux ......................................................................................................................................................... 72 8.4  Linux ............................................................................................................................................ 74 8.5 .................................................................................................................................................................. 75 8.6 Linux ..................................................................................................................................... 76
+A ........................................................................................................................... 78
+A.1 ............................................................................................................................................................. 78 A.2 ............................................................................................................................................................. 78 A.3 .......................................................................................................................................................................... 78 A.4 .......................................................................................................................................................................... 79
+B ........................................................................................................................................... 80
+B.1 ............................................................................................................................................................................................ 80 B.2 ....................................................................................................................................................................................... 82
+
+ 06 (2024-04-08)
+
+ © 
+
+vi
+
+  
+
+1 
+
+1 
+ArmRed Hat Enterprise LinuxRHELCentOSSUSE Linux Enterprise ServerSLESArm
+
+ ArmSmart Provisioning  
+ 2     
+ SP686CSP186RAIDSP686C&SP186 OS
+
+PCKVM
+ PCPC  PC7.4 
+ KVM 7.1 
+
+ 06 (2024-04-08)
+
+ © 
+
+1
+
+  
+
+2 
+
+2-1  2-1 
+
+2 
+
+ 06 (2024-04-08)
+
+ © 
+
+2
+
+  
+
+3 
+
+3 
+
+ArmOS  OS
+Arm  
+
+ 3-1 
+
+  
+
+Smart
+Provisi
+oning  
+
+Smart Provisioning 
+Smart Provisioning  
+Smart Provisioning
+ 
+  
+  
+
+ 
+
+
+ 
+
+
+1  3-1
+
+ 06 (2024-04-08)
+
+ © 
+
+3
+
+  
+ 3-1 
+
+3 
+
+2 
+3 OS
+
+CPU OS OS
+1.  2. ""
+3-2 ""OS
+
+ 06 (2024-04-08)
+
+ © 
+
+4
+
+  
+
+ 3-2  OS
+
+3 
+
+4 OS   4 Smart Provisioning  5  ----
+
+ 06 (2024-04-08)
+
+ © 
+
+5
+
+  
+
+4 Smart Provisioning 
+
+4 Smart Provisioning 
+
+
+
+Smart Provisioning Smart Provisioning  
+Smart ProvisioningSmart Provisioning
+   
+4.1 
+4.2 OS
+
+4.1 
+
+4.1.1  OS 
+
+
+1 OS 
+2 Smart Provisioning Smart Provisioning 
+3 Smart Provisioning    a. Smart Provisioning b. ""
+
+ 06 (2024-04-08)
+
+ © 
+
+6
+
+  
+
+4 Smart Provisioning 
+c. Smart Provisioning "SmartProvisioning-Vxxx-aarch64.zip"xxx 
+ 4-1  Smart Provisioning 
+
+  ----
+4.1.2 BIOS 
+4.1.2.1  SPCR 
+BIOSSPCR
+ 920 
+TaiShan 2002280BIOS 1 BIOS
+BIOS  (920)" > BIOS " 2 """""Advanced"4-2
+
+ 06 (2024-04-08)
+
+ © 
+
+7
+
+  
+ 4-2 Advanced 
+
+4 Smart Provisioning 
+
+3 """""MISC Config""Enter" "MISC Config"4-3
+
+ 06 (2024-04-08)
+
+ © 
+
+8
+
+  
+ 4-3 MISC Config 
+
+4 Smart Provisioning 
+
+4 """""Support SPCR""Enter" 5 "Support SPCR""Disabled" 6 "F10"
+"Save configuration changes and exit" 7 "Yes""Enter"
+ ----
+ 916 
+TaiShan 1002280BIOS 1 BIOS
+BIOS  (916)" > BIOS " 2 """""Advanced"4-4
+
+ 06 (2024-04-08)
+
+ © 
+
+9
+
+  
+ 4-4 Advanced 
+
+4 Smart Provisioning 
+
+3 """""Console Redirection""Enter" "Console Redirection"4-5
+
+ 06 (2024-04-08)
+
+ © 
+
+10
+
+  
+ 4-5 Console Redirection 
+
+4 Smart Provisioning 
+
+4 """""ACPI SPCR TABLE""Enter" 5 "ACPI SPCR TABLE""Disable" 6 "F10"
+"Save configuration and exit" 7 "Y"
+----
+
+4.1.2.2  BIOS 
+TaiShan 2002280BIOS 
+ TaiShan 100BIOS  (916)  TaiShan 200BIOS  (920)
+
+
+1    7.1   7.4 
+
+ 06 (2024-04-08)
+
+ © 
+
+11
+
+  
+
+4 Smart Provisioning 
+
+2 BIOS Setup
+1.  ­   ­ 
+i.   
+ii. """" 2. 4-6"Delete""F4"
+­ 4-72.3 2.4
+­ 4-82.3 2.4
+
+ 4-6 BIOS 
+
+3.  "Input current password"4-7 
+
+BIOSTaiShan 
+
+ 06 (2024-04-08)
+
+ © 
+
+12
+
+  
+
+ 4-7 
+
+4 Smart Provisioning 
+
+4.  
+first loginBIOSSetup BIOSSetup
+a. 4-8"Enter"
+ 4-8 
+
+b. "Input new password"4-9
+
+816 
+
+ 06 (2024-04-08)
+
+ © 
+
+13
+
+  
+
+ 4-9 Input new password 
+
+4 Smart Provisioning 
+
+c. "Enter" 4-10
+ 4-10 
+
+d. "Enter" 4-11
+ 4-11 
+
+e. "Enter" "Input current password"4-12
+
+ 06 (2024-04-08)
+
+ © 
+
+14
+
+  
+
+ 4-12 Input current password 
+
+4 Smart Provisioning 
+
+f.  5. "Enter"Setup 3  1. "Main"4-13
+ 4-13 "Main"
+
+2. "System Time"
+24"::""Tab""Enter" 
+­ "+"1
+­ "-"1
+­ "Enter""Enter" 
+
+ 06 (2024-04-08)
+
+ © 
+
+15
+
+  
+
+4 Smart Provisioning 
+
+
+BIOS 
+3. "System Date" "//""Tab""Enter"  ­ "+"1 ­ "-"1 ­ "Enter""Enter" 
+4 
+"Boot""Exit" "Boot" "Exit" 
+
+ "Boot" 
+ "Exit"
+ "Boot" a. "Boot" "Boot"SP BIOS  (920) 
+ 4-14 Boot 
+
+ 06 (2024-04-08)
+
+ © 
+
+16
+
+  
+
+4 Smart Provisioning 
+
+b.  i. "Boot Type Order""Enter" "Boot Type Order"4-15
+
+ 4-15 Boot Type Order 
+
+ii. """""+""-" OS
+
+   "Hard Disk Driver""CD/DVD-ROM
+Driver""PXE""Others"
+c. 
+
+ ArmUEFI  
+PXEBIOS "PXE"""
+ BIOS  (916)  BIOS  (920) RAID i. 4.2"Boot Type Order""Hard Disk Driver"  ii. "EFI""Enter""EFI"4-16
+
+ 06 (2024-04-08)
+
+ © 
+
+17
+
+  
+
+4 Smart Provisioning 
+ /EFI"EFI" 
+ 4-16 "EFI"
+
+iii. "EFI""Hard Disk Driver""Enter" iv. "+""-"RAID
+
+
+ OSHard Disk DriverOS
+OS
+ OSHard Disk DriverOS
+OS
+
+i. 4.2"Boot Type Order""CD/DVD-ROM Driver"
+ii. "EFI""CD/DVD-ROM Driver""Enter" iii. "+""-"
+
+PXE
+i. 4.2"Boot Type Order""PXE" 
+ii. "EFI""PXE""Enter" iii. "+""-"PXE
+
+USB
+
+ 06 (2024-04-08)
+
+ © 
+
+18
+
+  
+
+4 Smart Provisioning 
+i. 4.2"Boot Type Order""Others" 
+ii. "EFI""Others""Enter" iii. "+""-"USB
+
+
+ OSUSBUSB  OSSDSD d.  i. "Boot Next""Enter" ii.  OSPXENONE 
+
+e. "F10" "Save configuration changes and exit"
+f. "Yes""Enter" 
+ "Exit" a. "Exit" b. 4-17
+
+"Exit"OSPXE 
+ OSOS"Enter"  "UEFI DVD-ROM VM 1.1.0"
+"Enter"
+ PXE"UEFI PXEv4 (MAC:xxxxxxx)" "Enter" 
+
+ 06 (2024-04-08)
+
+ © 
+
+19
+
+  
+
+ 4-17 "Exit"
+
+4 Smart Provisioning 
+
+----
+4.2  OS
+Smart Provisioning 
+ Smart Provisioning 
+OS8 OS 6 Firmware
+
+ 06 (2024-04-08)
+
+ © 
+
+20
+
+  
+
+5 
+
+5 
+
+
+
+ISOOS      5.1  5.2 OS
+
+5.1 
+
+5.1.1  OS 
+
+5.1.2  RAID 
+
+
+1 RAID
+RAIDRAID RAID  (Arm)
+2   RAIDVDRAID RAIDRAID  RAID (Arm)  RAIDBIOS"Boot" RAID BIOSBIOS ­ BIOS  (916)
+
+ 06 (2024-04-08)
+
+ © 
+
+21
+
+  
+­ BIOS  (920) ----
+5.1.3 BIOS 
+
+5 
+
+5.1.3.1  SPCR 
+BIOSSPCR
+ 920 
+TaiShan 2002280BIOS 1 BIOS
+BIOS  (920)" > BIOS " 2 """""Advanced"5-1
+ 5-1 Advanced 
+
+3 """""MISC Config""Enter" "MISC Config"5-2
+
+ 06 (2024-04-08)
+
+ © 
+
+22
+
+  
+ 5-2 MISC Config 
+
+5 
+
+4 """""Support SPCR""Enter" 5 "Support SPCR""Disabled" 6 "F10"
+"Save configuration changes and exit" 7 "Yes""Enter"
+ ----
+ 916 
+TaiShan 1002280BIOS 1 BIOS
+BIOS  (916)" > BIOS " 2 """""Advanced"5-3
+
+ 06 (2024-04-08)
+
+ © 
+
+23
+
+  
+ 5-3 Advanced 
+
+5 
+
+3 """""Console Redirection""Enter" "Console Redirection"5-4
+
+ 06 (2024-04-08)
+
+ © 
+
+24
+
+  
+ 5-4 Console Redirection 
+
+5 
+
+4 """""ACPI SPCR TABLE""Enter" 5 "ACPI SPCR TABLE""Disable" 6 "F10"
+"Save configuration and exit" 7 "Y"
+----
+
+5.1.3.2  BIOS 
+TaiShan 2002280BIOS 
+ TaiShan 100BIOS  (916)  TaiShan 200BIOS  (920)
+
+
+1    7.1   7.4 
+
+ 06 (2024-04-08)
+
+ © 
+
+25
+
+  
+
+5 
+
+2 BIOS Setup
+1.  ­   ­ 
+i.   
+ii. """" 2. 5-5"Delete""F4"
+­ 5-62.3 2.4
+­ 5-72.3 2.4
+
+ 5-5 BIOS 
+
+3.  "Input current password"5-6 
+
+BIOSTaiShan 
+
+ 06 (2024-04-08)
+
+ © 
+
+26
+
+  
+
+ 5-6 
+
+5 
+
+4.  
+first loginBIOSSetup BIOSSetup
+a. 5-7"Enter"
+ 5-7 
+
+b. "Input new password"5-8
+
+816 
+
+ 06 (2024-04-08)
+
+ © 
+
+27
+
+  
+
+ 5-8 Input new password 
+
+5 
+
+c. "Enter" 5-9
+ 5-9 
+
+d. "Enter" 5-10
+ 5-10 
+
+e. "Enter" "Input current password"5-11
+
+ 06 (2024-04-08)
+
+ © 
+
+28
+
+  
+
+ 5-11 Input current password 
+
+5 
+
+f.  5. "Enter"Setup 3  1. "Main"5-12
+ 5-12 "Main"
+
+2. "System Time"
+24"::""Tab""Enter" 
+­ "+"1
+­ "-"1
+­ "Enter""Enter" 
+
+ 06 (2024-04-08)
+
+ © 
+
+29
+
+  
+
+5 
+
+
+BIOS 
+3. "System Date" "//""Tab""Enter"  ­ "+"1 ­ "-"1 ­ "Enter""Enter" 
+4 
+"Boot""Exit" "Boot" "Exit" 
+
+ "Boot" 
+ "Exit"
+ "Boot" a. "Boot" "Boot"SP BIOS  (920) 
+ 5-13 Boot 
+
+ 06 (2024-04-08)
+
+ © 
+
+30
+
+  
+b.  i. "Boot Type Order""Enter" "Boot Type Order"5-14
+ 5-14 Boot Type Order 
+
+5 
+
+ii. """""+""-" OS
+
+   "Hard Disk Driver""CD/DVD-ROM
+Driver""PXE""Others"
+c. 
+
+ ArmUEFI  
+PXEBIOS "PXE"""
+ BIOS  (916)  BIOS  (920) RAID i. 4.2"Boot Type Order""Hard Disk Driver"  ii. "EFI""Enter""EFI"5-15
+
+ 06 (2024-04-08)
+
+ © 
+
+31
+
+  
+
+5 
+ /EFI"EFI" 
+ 5-15 "EFI"
+
+iii. "EFI""Hard Disk Driver""Enter" iv. "+""-"RAID
+
+
+ OSHard Disk DriverOS
+OS
+ OSHard Disk DriverOS
+OS
+
+i. 4.2"Boot Type Order""CD/DVD-ROM Driver"
+ii. "EFI""CD/DVD-ROM Driver""Enter" iii. "+""-"
+
+PXE
+i. 4.2"Boot Type Order""PXE" 
+ii. "EFI""PXE""Enter" iii. "+""-"PXE
+
+USB
+
+ 06 (2024-04-08)
+
+ © 
+
+32
+
+  
+
+5 
+i. 4.2"Boot Type Order""Others" 
+ii. "EFI""Others""Enter" iii. "+""-"USB
+
+
+ OSUSBUSB  OSSDSD d.  i. "Boot Next""Enter" ii.  OSPXENONE 
+
+e. "F10" "Save configuration changes and exit"
+f. "Yes""Enter" 
+ "Exit" a. "Exit" b. 5-16
+
+"Exit"OSPXE 
+ OSOS"Enter"  "UEFI DVD-ROM VM 1.1.0"
+"Enter"
+ PXE"UEFI PXEv4 (MAC:xxxxxxx)" "Enter" 
+
+ 06 (2024-04-08)
+
+ © 
+
+33
+
+  
+
+ 5-16 "Exit"
+
+5 
+
+----
+5.2  OS
+ISOOS OSOS OSTaiShanCentOS 7.6    
+
+
+ 6 FirmwareOS8 OS
+1  2 
+1.  ­ OS2.2~2.5 3 ­ ISO2.2
+2. Remote Control  5-17
+
+ 06 (2024-04-08)
+
+ © 
+
+34
+
+  
+
+ 5-17 
+
+5 
+
+3. """" ""
+4. ISO"" 5. ""
+""""5-18
+ 5-18 
+3 BIOS 1.    2. "" 3. "Delete""F4"BIOS  
+ 5-19 
+
+ 06 (2024-04-08)
+
+ © 
+
+35
+
+  
+4. BIOS5-20
+ 5-20 BIOS 
+
+5 
+
+4  1. """""Exit" 2. "UEFI DVD-ROM VM 1.1.0""Enter"
+
+ 06 (2024-04-08)
+
+ © 
+
+36
+
+  
+
+ 5-21 Exit 
+
+5 
+
+5-22  5-22 
+
+3. "Install CentOS 7""Enter" 55-23
+
+ 06 (2024-04-08)
+
+ © 
+
+37
+
+  
+
+ 5-23 
+
+5 
+
+4. "Continue" "INSTALLATION SUMMARY"5-245-25
+ 5-24 INSTALLATION SUMMARY  1
+
+ 06 (2024-04-08)
+
+ © 
+
+38
+
+  
+
+ 5-25 INSTALLATION SUMMARY  2
+
+5 
+
+5. "INSTALLATION SUMMARY" a. LOCALIZATION
+ "DATE&TIME""Done" 
+ "KEYBOARD""Done" "English"
+ "LANGUAGE SUPPORT" "Done""English" b. SOFTWARE"SOFTWARE SELECTION" "SOFTWARE SELECTION" "Server with GUI""Development Tools"5-26  "Done"
+
+ 06 (2024-04-08)
+
+ © 
+
+39
+
+  
+
+ 5-26 SOFTWARE SELECTION 
+
+5 
+
+c. SYSTEM"INSTALLATION DESTINATION" "INSTALLATION DESTINATION" i. "I will configure partitioning" "Done"5-27
+ 5-27 INSTALLATION DESTINATION 
+
+ii. "Standard Partition"
+
+ 06 (2024-04-08)
+
+ © 
+
+40
+
+  
+
+5 
+
+ "LVM""Standard Partition"  "Click here to create
+them automatically" 
+ 5-28 
+
+iii. "Delete" iv. "+"
+
+ "/boot/efi"200MB"/boot""swap"
+"/"4
+ "/boot/efi""swap"File System
+ext4
+
+ 06 (2024-04-08)
+
+ © 
+
+41
+
+  
+
+ 5-29 
+
+5 
+
+ 5-30  File System 
+
+v. "Done" 
+
+5-31
+
+ 06 (2024-04-08)
+
+ © 
+
+42
+
+  
+
+ 5-31 
+
+5 
+
+vi. "Accept Changes" 
+d. SYSTEM"NETWORK &HOST NAME" i.  ii. Host name iii. "Done"
+ 5-32 
+
+ 06 (2024-04-08)
+
+ © 
+
+43
+
+  
+6. "Begin Installation"
+
+5 
+
+5-33  5-33 
+
+7. "ROOT PASSWORD"rootAdministrator "Done"5-34
+
+ 06 (2024-04-08)
+
+ © 
+
+44
+
+  
+
+ 5-34 
+
+5 
+
+8. "USER CREATION" "Done"5-35
+ 5-35 
+
+9. "Finish Configuration"5-36
+
+ 06 (2024-04-08)
+
+ © 
+
+45
+
+  
+
+ 5-36 
+
+5 
+
+10. "Reboot"5-37  5-37 
+
+"INITIAL SETUP"5-38
+
+ 06 (2024-04-08)
+
+ © 
+
+46
+
+  
+
+ 5-38 INITIAL SETUP 
+
+5 
+
+11. "LICENSE INFORMATION" 12. "I accept the license agreement""Done"
+ 5-39 LICENSE INFORMATION 
+
+OS5-40
+
+ 06 (2024-04-08)
+
+ © 
+
+47
+
+  
+
+ 5-40 OS 
+
+5 
+
+13. root/Administrator  
+14. "English""Next"
+ 5-41  OS 
+
+ 06 (2024-04-08)
+
+ © 
+
+48
+
+  
+15. "English(US)""Next"
+ 5-42 
+
+5 
+
+16. ONOFF"Next"  5-43 
+
+
+
+ 06 (2024-04-08)
+
+ © 
+
+49
+
+  
+
+ 5-44 OS 
+
+5 
+
+----
+
+ 06 (2024-04-08)
+
+ © 
+
+50
+
+  
+
+6  Firmware
+
+6  Firmware
+
+ Computing Component iDriver  Firmware Firmware
+ Firmware  A 
+6.1  6.2 Linux OSFirmware 6.3 Linux OS 6.4 Firmware
+6.1 
+FirmwareFirmware
+
+
+ PCIe 
+  Firmware
+ Firmware
+ Firmware Firmware
+
+
+1   
+
+ 06 (2024-04-08)
+
+ © 
+
+51
+
+  
+
+6  Firmware
+a. Computing Component iDriver b. "" c. ""
+Firmware 6-1
+
+OSFirmware FirmwareOS
+ 6-1 OS /Firmware 
+
+ 
+2    a.  b.   c. "" d.  e. "" 6-2
+ 6-2 
+
+f. """Link" 
+g.   
+3 Firmware  
+
+ 06 (2024-04-08)
+
+ © 
+
+52
+
+  
+
+6  Firmware
+
+a. Computing Component iDriver b. "" c. """FW" d. Firmware  
+----
+
+6.2  Linux OS  Firmware 
+LinuxFirmware Firmware CentOS 7.6BCM01ETHAFirmware 
+
+1  7.4 
+2 ISO"onboard_driver_CentOS7.6"
+1.   6-3
+ 6-3 
+
+2. """" ""
+3. ISO"" 4. ""
+""""6-4
+ 6-4 
+
+3 root
+4 mount"/mnt"
+mount /dev/sr0 /mnt
+
+ 06 (2024-04-08)
+
+ © 
+
+53
+
+  
+
+6  Firmware
+
+5 "/root/driver"
+mkdir /root/driver
+6 cpISO"/root/ driver"
+cp -vr /mnt/* /root/driver
+7 "/root/driver"
+cd /root/driver
+8 
+chmod +x install.sh ./install.sh
+
+Choose Command list ########################################################## 1: Automatically install all of the drivers 2: To check the current module information and driver version H: Help Q: Exit Menu Note: Note1: The driver needs to be manually installed, the installation method is to view the readme. Note2: Obtain the firmware update guide at https://support.huawei.com/enterprise/en/managementsoftware/taishanserver-idriver-pid-251215329/software. Note3: There is a conflict between the OFED driver version and the recommended version of the driver is installed. Note4: The NIC fireware version cannot be queried because ethtool does not exist on the OS.
+########################################################## Your Choice [1,2,H,Q]>
+9 "2"
+
+
+ "q"  "1"
+
+ 06 (2024-04-08)
+
+ © 
+
+54
+
+  
+
+6  Firmware
+
+
+FirmwareDriver VersionFirmware Version Firmware Firmware  iDriverFirmwareFirmware
+  iDriverFirmwareFirmware
+
+10 7~9
+----
+
+ IO TM210 IO  TM280 IO 
+ Hi1822FC HBA IN200    IN300 FC HBA 
+ Mellanox
+6.3  Linux OS 
+  CentOS 7.6BCM01ETHA iDriverreadme
+
+ readme  readme  
+readme  FirmwareiDriverFirmware
+
+
+1  7.4 
+2 ISO"onboard_driver_CentOS7.6"
+1. Remote Control  6-5
+ 6-5 
+
+ 06 (2024-04-08)
+
+ © 
+
+55
+
+  
+
+6  Firmware
+
+2. """" ""
+3. ISO"" 4. ""
+""""6-6
+
+ 6-6 
+
+3 root
+
+ 
+4 mount"/mnt"
+mount /dev/sr0 /mnt
+5 "/root/driver"
+mkdir /root/driver
+6 cpISO"/root/ driver"
+cp -vr /mnt/* /root/driver
+7 "/root/driver"
+cd /root/driver
+8 
+chmod +x install.sh ./install.sh
+
+
+ 06 (2024-04-08)
+
+ © 
+
+56
+
+  
+
+6  Firmware
+
+9 "1" 
+
+ 
+"Result":"success","ErrorInfo":"NA"
+  
+$ddri_name_install install failed,pls check ${mypwd}/log_install_failed.log
+  
+Currently OS without install the gcc/make and kernel packages,pls install them and reference the readme.txt under ${mypwd} directory
+ iDriver readme
+
+ 06 (2024-04-08)
+
+ © 
+
+57
+
+  
+
+6  Firmware
+
+$ddri_devname must manual install $ddri_name driver pls reference readme.txt which in the driver package or OS installation guide to manually install drivers.
+10 
+----
+
+6.4  Firmware
+ RAIDES3000 V5 NVMe PCIe SSD  
+a.  b. """ > " c. "-" d.  e. """ > " f. 
+ iBMCBIOSCPLDiBMC" "SmartKit Computing XXX "" 
+
+ 06 (2024-04-08)
+
+ © 
+
+58
+
+  
+
+7 
+
+7 
+
+7.1  7.2 VGA 7.3  7.4  7.5 WinSCP 7.6 
+
+7.1 
+7.2  VGA7.3  
+
+1.  2. " - " 3.  4. """ > " 5. 
+
+7.2  VGA 
+ TaiShan 2002280
+
+1  ""
+
+ 06 (2024-04-08)
+
+ © 
+
+59
+
+  
+
+7 
+
+2 USBUSB
+3 PS2
+4 DB15VGA 
+5 VGA
+
+ 7-1  USB  PS2  VGA 
+
+----
+7.3 
+ TaiShan X6000
+
+1  2 7-2
+
+ 06 (2024-04-08)
+
+ © 
+
+60
+
+  
+ 7-2 
+
+7 
+
+3 7-2  ----
+7.4 
+
+7.4.1 V549  iBMC
+
+
+
+PCJava iBMC
+
+
+1   iBMCIP  iBMC
+2  1. PCiBMC 2. iBMCIP
+3 iBMC Web 1. IEiBMCIP"Enter" https://iBMCIP IEiBMC7-3
+
+ 06 (2024-04-08)
+
+ © 
+
+61
+
+  
+
+7 
+
+ ­ IE"()" ­ """"
+ 7-3  iBMC 
+
+2. iBMC a.  b. 
+
+TaiShan 200TaiShan 100iBMC TaiShan 
+c. "iBMC" d. ""iBMC Web
+4  1. """" 7-4
+
+ 06 (2024-04-08)
+
+ © 
+
+62
+
+  
+
+ 7-4 
+
+7 
+
+2. HTML5Java  7-57-6
+ 7-5 Java
+
+ 06 (2024-04-08)
+
+ © 
+
+63
+
+  
+
+ 7-6 HTML5
+
+7 
+
+----
+7.4.2 V561  iBMC  V3.01.00.00  iBMC
+
+
+
+Java iBMC
+
+
+1   iBMCIP  iBMC
+2  1. PCiBMC 2. iBMCIP
+3  1. InternetExploreriBMCIP "Enter" https://iBMCIP
+
+ 06 (2024-04-08)
+
+ © 
+
+64
+
+  
+
+7 
+
+
+IPv6[ ]IPv4 ­ IPv4"192.168.2.100" ­ [IPv6]"[fc00::64]"
+InternetExploreriBMC7-7 
+­ InternetExplorer" ()"
+­ """"
+ 7-7  iBMC 
+
+2. iBMC
+
+ 06 (2024-04-08)
+
+ © 
+
+65
+
+  
+
+a.  
+iBMCTaiShan 
+b. "iBMC" c. ""
+""7-8
+ 7-8 
+
+7 
+
+4 
+1. "" 2. HTML5Java
+ 7-97-10
+
+ 06 (2024-04-08)
+
+ © 
+
+66
+
+  
+
+ 7-9 HTML5
+
+7 
+
+ 7-10 Java
+
+----
+
+ 06 (2024-04-08)
+
+ © 
+
+67
+
+  
+7.5  WinSCP 
+
+1 SFTP 2 
+1. IP 2.  3 "WinSCP""WinSCP.exe" "WinSCP "7-11
+ "Languages"
+ 7-11 WinSCP 
+
+7 
+
+4 
+
+ HIP"192.168.2.10"  R"22"  Uadmin123  Padmin123
+
+ 06 (2024-04-08)
+
+ © 
+
+68
+
+  
+
+7 
+
+ K  "SFTP""SCPF" 5 "" "WinSCP"
+
+ " ""Y""WinSCP"
+ Windows 7"C:\Users\Administrator \Documents""/root"
+6 
+----
+
+7.6 
+""PC OSOS
+
+1   iBMCIP  iBMC
+2  7.4 
+3 "" 1. """ " 
+2.   7-12
+
+ 7-12 
+
+3. "" 4. """D:\test"
+
+ 06 (2024-04-08)
+
+ © 
+
+69
+
+  
+
+7 
+
+
+
+5. "" OS
+4 
+3.4 
+5 OS 1. "root"OS 2. 3.4 OSOS 3. 5.2"/tmp"
+----
+
+ 06 (2024-04-08)
+
+ © 
+
+70
+
+  
+
+8  OS 
+
+8  OS 
+
+8.1  8.2  8.3 Linux 8.4 Linux 8.5  8.6 Linux
+
+8.1 
+ DUMP
+LinuxkdumpLinuxkdump LinuxRHELSLESkdump OSkdumpOS 
+8.1.1 
+
+Kexec kdump
+
+BIOSLinuxKexec BIOSLinux 
+Linux kernel  Linux crash kdumpkdumpLinux crash
+
+ 06 (2024-04-08)
+
+ © 
+
+71
+
+  
+
+8  OS 
+
+kdump
+   
+kdump Kexec (crash kernel)(capture kernel) Kexec 
+kdump 
+8.1.2  kdump
+OSkdump    kdump
+
+8.2 
+  SOLiBMC
+LinuxSOLLinux     
+
+8.3  Linux 
+
+
+1 "sysctl"kernel.sysrq = 1
+
+ 06 (2024-04-08)
+
+ © 
+
+72
+
+  
+2 sysctl -p
+
+8  OS 
+
+----
+
+
+
+"Alt+PrtSc+M"2dmesg 
+
+
+
+ "Alt+PrtSc+T"  "Alt+PrtSc+W"  "Alt+PrtSc+C"kdump
+
+
+3
+
+ 06 (2024-04-08)
+
+ © 
+
+73
+
+  
+
+8  OS 
+
+8.4  Linux 
+ 
+
+
+
+OScat /proc/sys/kernel/printk"7"
+
+[root@localhost ~] # cat /proc/sys/kernel/printk
+
+74
+
+17
+
+
+
+
+
+OS
+OSecho N > /proc/sys/kernel/printkN 8-1
+
+[root@localhost ~] # echo 6 > /proc/sys/kernel/printk
+
+[root@localhost ~] # cat /proc/sys/kernel/printk
+
+64
+
+17
+
+ 8-1 
+
+
+
+
+
+0
+
+KERN_EMERG
+
+1
+
+KERN_ALERT
+
+2
+
+KERN_CRIT
+
+3
+
+KERN_ERR
+
+4
+
+KERN_WARNING
+
+5
+
+KERN_NOTICE
+
+6
+
+KERN_INFO
+
+7
+
+KERN_DEBUG
+
+
+ 
+
+ 
+  KERN_ERR 
+ 
+ 
+ 
+ 
+
+ 06 (2024-04-08)
+
+ © 
+
+74
+
+  
+
+8  OS 
+
+8.5 
+OSiBMCOS  
+CentOS 7.6OS "Ctrl+Alt+Fx"x17
+ "Ctrl+Alt+F1" 8-1
+ 8-1 
+
+setterm -blank 0 -powersave off -powerdown 0  
+ "Ctrl+Alt+F7" 8-2
+
+
+ 06 (2024-04-08)
+
+ © 
+
+75
+
+  
+
+ 8-2 
+
+8  OS 
+
+8.6 Linux 
+
+ 
+
+
+1. 8.1  OS
+2. 8.2  OS
+3. 8.3 Linux 
+4. 8.4 Linux  
+5. 8.5  
+ 
+ kdump 8.1 kdump vmcore
+  SmartKitSmartKit SmartKit Computing iBMC"dump_info.tar.gz""dump_info\OSDump" "systemcom.tar""systemcom.dat" "e820"
+
+ 06 (2024-04-08)
+
+ © 
+
+76
+
+  
+
+8  OS 
+
+  sysctl -p 
+kernel.sysrq = 1
+  cat /proc/sys/kernel/printk 
+  KVMsetterm -blank 0 -powersave off -powerdown 05
+
+ 06 (2024-04-08)
+
+ © 
+
+77
+
+  
+
+A 
+
+A 
+
+ 
+A.1 
+ 
+             
+A.2 
+   
+A.3 
+  
+
+ 06 (2024-04-08)
+
+ © 
+
+78
+
+  
+
+A 
+
+A.4 
+ 
+
+
+
+
+
+
+     
+
+
+
+ >  > 
+
+
+
+ 
+
+
+
+ 
+  ­ 
+ 400-822-9999
+ support_e@huawei.com
+­  
+­ 
+ 400-830-2118
+ support@huawei.com
+­  
+ 
+
+ 06 (2024-04-08)
+
+ © 
+
+79
+
+  
+
+B 
+
+B 
+
+B.1 
+
+ C  
+
+D  F 
+IP
+I iBMC
+
+Internet
+
+
+QoS / CPU  
+
+Client  IPIP IP IP
+ IPMI SNMPRedfish  TCP/IP 
+
+ 06 (2024-04-08)
+
+ © 
+
+80
+
+  
+ IP
+J  
+
+IP
+
+K KVM   M 
+P PCIe
+
+
+B 
+
+32  IP"" 127.0.0.1IP  
+ 19"U"
+  
+  VLAN
+IPIP IPIP 
+ Ethernet FDDILAN Wi-Fi1000Mb/s(1Gb/s) 
+
+
+ 
+ EMC 
+PCIe PCI Express PCIAGP  PCI AGP   
+  
+
+ 06 (2024-04-08)
+
+ © 
+
+81
+
+  
+ W  
+X  Y  
+
+Z  
+
+
+
+B 
+
+ 
+  Straight Through cable Crossover cable
+
+ 
+
+ 
+Ethernet/ CSMA/CD10100 100010000Mbit/s
+  
+
+ 
+
+
+B.2 
+ B BIOS C CPLD
+CPU D
+
+
+
+
+
+Basic Input/Output System
+
+/
+
+Complex Programmable Logical Device
+Central Processing Unit
+
+ 
+
+ 06 (2024-04-08)
+
+ © 
+
+82
+
+  
+ DHCP
+F FC G GRUB I iBMC
+IE IP J JRE K KVM
+L LAN O OS P PC PXE R RAID
+RJ45 S SAN SAS SATA
+ 06 (2024-04-08)
+
+
+Dynamic Host Configuration Protocol
+
+B 
+ 
+
+Fiber Channel
+
+
+
+Grand Unified Bootloader
+
+
+
+Intelligent Baseboard Management Controller
+Internet Explorer
+Internet Protocol
+
+
+ 
+
+Java Runtime Environment
+
+Java
+
+Keyboard, Video, and Mouse
+
+ 
+
+Local Area Network
+
+
+
+Operating System
+
+
+
+Personal Computer Preboot Execute Environment
+
+ 
+
+Redundant Array of Independent Disks
+Registered Jack 45
+
+ RJ45
+
+Storage Area Network
+Serial Attached SCSI
+Serial Advanced Technology Attachment
+
+ SCSI 
+
+ © 
+
+83
+
+  
+ SD SFTP SOL U UEFI
+USB UTC V VD VGA W WebUI
+
+ Secure Digital Card Secure File Transfer Protocol Serial Over LAN
+Unified Extensible Firmware Interface Universal Serial Bus Universal Time Coordinated
+Virtual Drive Video Graphics Array
+Web User Interface
+
+B     
+  
+ 
+Web
+
+ 06 (2024-04-08)
+
+ © 
+
+84
+
+

@@ -1,0 +1,417 @@
+{
+  "metadata": {
+    "name": "TaiShan-200服务器知识库文档关系映射",
+    "description": "21个文档之间的逻辑关系、交叉引用和推荐阅读路径",
+    "version": "1.0",
+    "created_date": "2026-03-01",
+    "purpose": "为Dify知识库提供文档导航和关联信息"
+  },
+  "document_relationships": {
+    "doc_001": {
+      "title": "华为TaiShan_产品概述",
+      "related_docs": {
+        "前置文档": [],
+        "关联文档": ["doc_002", "doc_003"],
+        "后续文档": ["doc_008"],
+        "推荐阅读顺序": 1
+      },
+      "reference_sections": {
+        "新用户入门": ["doc_002", "doc_008"],
+        "产品对比": [],
+        "进阶配置": ["doc_003", "doc_009"]
+      }
+    },
+    "doc_002": {
+      "title": "TaiShan200_快速安装指南",
+      "related_docs": {
+        "前置文档": ["doc_001"],
+        "关联文档": ["doc_009", "doc_007"],
+        "后续文档": ["doc_006", "doc_008"],
+        "推荐阅读顺序": 2
+      },
+      "reference_sections": {
+        "环境检查": ["doc_009"],
+        "系统验证": ["doc_007"],
+        "后续配置": ["doc_006"],
+        "初期部署": ["doc_008"]
+      }
+    },
+    "doc_003": {
+      "title": "TaiShan200_用户指南",
+      "related_docs": {
+        "前置文档": ["doc_001", "doc_002"],
+        "关联文档": ["doc_019", "doc_016", "doc_012"],
+        "后续文档": ["doc_010"],
+        "推荐阅读顺序": 5
+      },
+      "reference_sections": {
+        "系统配置": ["doc_016"],
+        "管理界面": ["doc_019"],
+        "故障诊断": ["doc_012"],
+        "维护参考": ["doc_010"]
+      }
+    },
+    "doc_004": {
+      "title": "TaiShan_安全信息",
+      "related_docs": {
+        "前置文档": [],
+        "关联文档": ["doc_011", "doc_002"],
+        "后续文档": ["doc_011"],
+        "推荐阅读顺序": 3
+      },
+      "reference_sections": {
+        "安全加固": ["doc_011"],
+        "安装安全": ["doc_002"],
+        "紧急处理": ["doc_012"]
+      }
+    },
+    "doc_005": {
+      "title": "计算产品_保修卡",
+      "related_docs": {
+        "前置文档": [],
+        "关联文档": ["doc_010"],
+        "后续文档": [],
+        "推荐阅读顺序": 20
+      },
+      "reference_sections": {
+        "维护支持": ["doc_010"],
+        "服务手册": ["doc_010"]
+      }
+    },
+    "doc_006": {
+      "title": "华为服务器_操作系统安装指南",
+      "related_docs": {
+        "前置文档": ["doc_002"],
+        "关联文档": ["doc_008", "doc_009"],
+        "后续文档": ["doc_007"],
+        "推荐阅读顺序": 4
+      },
+      "reference_sections": {
+        "硬件准备": ["doc_002"],
+        "环境要求": ["doc_009"],
+        "初期部署": ["doc_008"],
+        "验收检查": ["doc_007"]
+      }
+    },
+    "doc_007": {
+      "title": "TaiShan200_验收手册",
+      "related_docs": {
+        "前置文档": ["doc_002", "doc_006"],
+        "关联文档": ["doc_008"],
+        "后续文档": ["doc_003", "doc_010"],
+        "推荐阅读顺序": 6
+      },
+      "reference_sections": {
+        "安装检查": ["doc_002", "doc_006"],
+        "功能测试": ["doc_003"],
+        "初期配置": ["doc_008"],
+        "故障排查": ["doc_012"]
+      }
+    },
+    "doc_008": {
+      "title": "TaiShan_开局指导书",
+      "related_docs": {
+        "前置文档": ["doc_001", "doc_002"],
+        "关联文档": ["doc_009", "doc_006", "doc_016"],
+        "后续文档": ["doc_007", "doc_003"],
+        "推荐阅读顺序": 3
+      },
+      "reference_sections": {
+        "产品介绍": ["doc_001"],
+        "物理安装": ["doc_002"],
+        "环境要求": ["doc_009"],
+        "系统部署": ["doc_006"],
+        "BIOS配置": ["doc_016"],
+        "后续验收": ["doc_007"]
+      }
+    },
+    "doc_009": {
+      "title": "TaiShan_设备运行环境要求",
+      "related_docs": {
+        "前置文档": ["doc_002"],
+        "关联文档": ["doc_008", "doc_006"],
+        "后续文档": [],
+        "推荐阅读顺序": 2
+      },
+      "reference_sections": {
+        "安装前必读": ["doc_002"],
+        "部署指导": ["doc_008"],
+        "系统安装": ["doc_006"]
+      }
+    },
+    "doc_010": {
+      "title": "TaiShan200_维护与服务指南",
+      "related_docs": {
+        "前置文档": ["doc_003", "doc_007"],
+        "关联文档": ["doc_012", "doc_013", "doc_014", "doc_015"],
+        "后续文档": [],
+        "推荐阅读顺序": 9
+      },
+      "reference_sections": {
+        "日常维护": ["doc_015"],
+        "故障排查": ["doc_012"],
+        "告警处理": ["doc_013"],
+        "固件升级": ["doc_014"],
+        "最佳实践": ["doc_015"]
+      }
+    },
+    "doc_011": {
+      "title": "TaiShan200_安全加固指南",
+      "related_docs": {
+        "前置文档": ["doc_004"],
+        "关联文档": ["doc_003"],
+        "后续文档": [],
+        "推荐阅读顺序": 7
+      },
+      "reference_sections": {
+        "安全警告": ["doc_004"],
+        "用户管理": ["doc_003"],
+        "iBMC安全": ["doc_019"]
+      }
+    },
+    "doc_012": {
+      "title": "TaiShan_故障处理",
+      "related_docs": {
+        "前置文档": ["doc_003"],
+        "关联文档": ["doc_010", "doc_013"],
+        "后续文档": [],
+        "推荐阅读顺序": 10
+      },
+      "reference_sections": {
+        "用户指南": ["doc_003"],
+        "维护指南": ["doc_010"],
+        "告警代码": ["doc_013"],
+        "iBMC监控": ["doc_019"]
+      }
+    },
+    "doc_013": {
+      "title": "TaiShan_iBMC告警处理",
+      "related_docs": {
+        "前置文档": ["doc_019"],
+        "关联文档": ["doc_012"],
+        "后续文档": [],
+        "推荐阅读顺序": 11
+      },
+      "reference_sections": {
+        "iBMC指南": ["doc_019"],
+        "故障处理": ["doc_012"],
+        "事件监控": ["doc_019"]
+      }
+    },
+    "doc_014": {
+      "title": "TaiShan_升级指导书",
+      "related_docs": {
+        "前置文档": ["doc_010"],
+        "关联文档": ["doc_016", "doc_019"],
+        "后续文档": [],
+        "推荐阅读顺序": 12
+      },
+      "reference_sections": {
+        "维护指南": ["doc_010"],
+        "BIOS升级": ["doc_016"],
+        "iBMC升级": ["doc_019"]
+      }
+    },
+    "doc_015": {
+      "title": "鲲鹏服务器_维护宝典",
+      "related_docs": {
+        "前置文档": ["doc_010"],
+        "关联文档": ["doc_016", "doc_019"],
+        "后续文档": [],
+        "推荐阅读顺序": 13
+      },
+      "reference_sections": {
+        "维护指南": ["doc_010"],
+        "BIOS知识": ["doc_016"],
+        "iBMC知识": ["doc_019"],
+        "RAID维护": ["doc_021"]
+      }
+    },
+    "doc_016": {
+      "title": "TaiShan_BIOS参数参考",
+      "related_docs": {
+        "前置文档": ["doc_003", "doc_008"],
+        "关联文档": ["doc_015", "doc_014"],
+        "后续文档": [],
+        "推荐阅读顺序": 14
+      },
+      "reference_sections": {
+        "用户指南": ["doc_003"],
+        "开局指导": ["doc_008"],
+        "维护宝典": ["doc_015"],
+        "固件升级": ["doc_014"]
+      }
+    },
+    "doc_017": {
+      "title": "华为服务器_iBMC_SNMP接口参考",
+      "related_docs": {
+        "前置文档": ["doc_019"],
+        "关联文档": ["doc_018"],
+        "后续文档": [],
+        "推荐阅读顺序": 16
+      },
+      "reference_sections": {
+        "用户指南": ["doc_019"],
+        "接口说明": ["doc_018"]
+      }
+    },
+    "doc_018": {
+      "title": "华为服务器_iBMC_SNMP接口说明",
+      "related_docs": {
+        "前置文档": ["doc_019"],
+        "关联文档": ["doc_017"],
+        "后续文档": [],
+        "推荐阅读顺序": 17
+      },
+      "reference_sections": {
+        "用户指南": ["doc_019"],
+        "接口参考": ["doc_017"]
+      }
+    },
+    "doc_019": {
+      "title": "TaiShan_iBMC_用户指南",
+      "related_docs": {
+        "前置文档": ["doc_003"],
+        "关联文档": ["doc_016", "doc_017", "doc_018", "doc_013"],
+        "后续文档": [],
+        "推荐阅读顺序": 8
+      },
+      "reference_sections": {
+        "用户指南": ["doc_003"],
+        "BIOS设置": ["doc_016"],
+        "SNMP接口": ["doc_017", "doc_018"],
+        "告警处理": ["doc_013"],
+        "维护宝典": ["doc_015"]
+      }
+    },
+    "doc_020": {
+      "title": "TM280_灵活IO卡_用户指南",
+      "related_docs": {
+        "前置文档": ["doc_003"],
+        "关联文档": ["doc_010"],
+        "后续文档": [],
+        "推荐阅读顺序": 18
+      },
+      "reference_sections": {
+        "维护指南": ["doc_010"],
+        "系统指南": ["doc_003"]
+      }
+    },
+    "doc_021": {
+      "title": "华为服务器_RAID控制卡_用户指南",
+      "related_docs": {
+        "前置文档": ["doc_003"],
+        "关联文档": ["doc_010", "doc_015"],
+        "后续文档": [],
+        "推荐阅读顺序": 19
+      },
+      "reference_sections": {
+        "维护指南": ["doc_010"],
+        "维护宝典": ["doc_015"],
+        "系统指南": ["doc_003"]
+      }
+    }
+  },
+  "reading_paths": {
+    "快速开始（新用户）": {
+      "path": "doc_001 → doc_002 → doc_009 → doc_008 → doc_006 → doc_007",
+      "estimated_time": "6-8小时",
+      "description": "从产品概述开始，一步步完成硬件安装、环境准备、系统部署、验收测试"
+    },
+    "日常运维（运维人员）": {
+      "path": "doc_003 → doc_010 → doc_012 → doc_013 → doc_015",
+      "estimated_time": "2-3天",
+      "description": "掌握用户界面、日常维护、故障排查、告警处理、最佳实践"
+    },
+    "安全加固（安全管理员）": {
+      "path": "doc_004 → doc_011 → doc_019 → doc_016",
+      "estimated_time": "4-6小时",
+      "description": "了解安全警告、配置加固、iBMC安全、BIOS安全设置"
+    },
+    "硬件配置（系统管理员）": {
+      "path": "doc_003 → doc_016 → doc_019 → doc_014 → doc_020 → doc_021",
+      "estimated_time": "8-10小时",
+      "description": "掌握系统配置、BIOS参数、iBMC管理、固件升级、硬件扩展"
+    },
+    "前沿参考（开发集成）": {
+      "path": "doc_019 → doc_017 → doc_018",
+      "estimated_time": "4-6小时",
+      "description": "深入了解iBMC接口、SNMP协议、系统集成"
+    },
+    "深度维护（技术顾问）": {
+      "path": "doc_015 → doc_016 → doc_019 → doc_014 → doc_012 → doc_013",
+      "estimated_time": "12-16小时",
+      "description": "掌握维护宝典、参数调优、高级配置、升级维护、综合故障处理"
+    }
+  },
+  "document_tree": {
+    "level": "知识体系树",
+    "structure": {
+      "1_产品与入门": {
+        "docs": ["doc_001"],
+        "description": "产品基础知识"
+      },
+      "2_安装与部署": {
+        "docs": ["doc_002", "doc_006", "doc_008", "doc_009"],
+        "description": "从硬件到系统的完整部署"
+      },
+      "3_安全与投产": {
+        "docs": ["doc_004", "doc_011", "doc_007"],
+        "description": "安全审查与正式上线"
+      },
+      "4_日常运维": {
+        "docs": ["doc_003", "doc_010", "doc_012", "doc_013"],
+        "description": "日常操作与故障处理"
+      },
+      "5_高级配置": {
+        "docs": ["doc_016", "doc_019", "doc_014", "doc_015"],
+        "description": "参数调优与深度管理"
+      },
+      "6_硬件扩展": {
+        "docs": ["doc_020", "doc_021"],
+        "description": "IO卡与存储配置"
+      },
+      "7_系统集成": {
+        "docs": ["doc_017", "doc_018"],
+        "description": "SNMP接口与远程管理"
+      },
+      "8_服务支持": {
+        "docs": ["doc_005"],
+        "description": "保修与服务条款"
+      }
+    }
+  },
+  "cross_references": {
+    "安装类文档": {
+      "quick_reference": ["doc_002", "doc_008"],
+      "detailed_reference": ["doc_009", "doc_006"],
+      "related_indices": ["doc_007"]
+    },
+    "维护类文档": {
+      "general": ["doc_010"],
+      "advanced": ["doc_015"],
+      "specific_issues": ["doc_012", "doc_013"]
+    },
+    "配置类文档": {
+      "basic": ["doc_003"],
+      "advanced": ["doc_016", "doc_019"],
+      "optimization": ["doc_014"]
+    },
+    "安全类文档": {
+      "mandatory": ["doc_004"],
+      "implementation": ["doc_011"],
+      "detailed": ["doc_019"]
+    }
+  },
+  "usage_in_dify": {
+    "purpose": "在Dify知识库中提供文档关联和导航",
+    "implementation": "将此映射文件作为文档管理和推荐的参考",
+    "features": [
+      "文档关系追溯",
+      "推荐阅读路径",
+      "知识体系结构",
+      "交叉引用管理",
+      "用户学习路径优化"
+    ]
+  }
+}

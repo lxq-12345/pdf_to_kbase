@@ -1,0 +1,691 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "name": "TaiShan-200服务器知识库",
+    "description": "华为TaiShan-200服务器的完整文档知识库，包含21个高质量Markdown文档",
+    "created_date": "2026-03-01",
+    "updated_date": "2026-03-01",
+    "total_documents": 21,
+    "knowledge_base_type": "document",
+    "format": "markdown",
+    "language": "Chinese",
+    "encoding": "UTF-8",
+    "retrieval_mode": "hybrid",
+    "top_k": 3,
+    "score_threshold": 0.5,
+    "chunk_strategy": {
+      "mode": "auto",
+      "chunk_size": 800,
+      "chunk_overlap": 50
+    }
+  },
+  "documents": [
+    {
+      "id": "doc_001",
+      "name": "华为TaiShan_产品概述",
+      "title": "华为TaiShan服务器 产品概述",
+      "file_name": "01_华为TaiShan_产品概述.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\01_华为TaiShan_产品概述.md",
+      "category": "产品信息",
+      "subcategory": "概述",
+      "summary": "华为TaiShan服务器是基于鲲鹏处理器的高性能服务器产品线，包含TaiShan 100系列和TaiShan 200系列。所有产品均采用ARM架构处理器，支持高效能计算、数据中心、云计算等多种应用场景。",
+      "keywords": ["TaiShan", "鲲鹏", "服务器", "产品规格", "配置参数"],
+      "tags": ["产品", "概述", "服务器"],
+      "metadata": {
+        "source_pdf": "华为TaiShan服务器彩页 01 .pdf",
+        "version": "01",
+        "total_lines": 264,
+        "estimated_words": 6000,
+        "table_count": 7,
+        "file_size_kb": 9.03,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["产品介绍", "TaiShan 100系列", "TaiShan 200系列", "产品对比分析"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_002",
+      "name": "TaiShan200_快速安装指南",
+      "title": "TaiShan 200 快速安装指南（型号2280）",
+      "file_name": "02_TaiShan200_快速安装指南_型号2280.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\02_TaiShan200_快速安装指南_型号2280.md",
+      "category": "安装部署",
+      "subcategory": "安装指南",
+      "summary": "TaiShan 200型号2280服务器的快速安装指南，包含产品简介、环境参数要求、物理安装、机柜安装、线缆连接、上电初始化、系统验证等内容。",
+      "keywords": ["安装", "快速开始", "硬件配置", "初始化", "环境要求"],
+      "tags": ["指南", "快速开始", "安装"],
+      "metadata": {
+        "source_pdf": "TaiShan 200 服务器 快速安装指南 (型号2280) 10.pdf",
+        "version": "10",
+        "total_lines": 498,
+        "estimated_words": 9500,
+        "table_count": 8,
+        "file_size_kb": 16.26,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["符号说明", "产品简介", "环境参数要求", "物理安装"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_003",
+      "name": "TaiShan200_用户指南",
+      "title": "TaiShan 200 用户指南（型号2280）",
+      "file_name": "03_TaiShan200_用户指南_型号2280.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\03_TaiShan200_用户指南_型号2280.md",
+      "category": "用户操作",
+      "subcategory": "用户手册",
+      "summary": "TaiShan 200型号2280服务器的完整用户手册，涵盖用户界面、系统配置、性能管理、故障诊断等内容，适用于系统管理员和维护人员。",
+      "keywords": ["用户指南", "操作", "配置", "管理", "型号2280"],
+      "tags": ["指南", "用户手册", "操作"],
+      "metadata": {
+        "source_pdf": "TaiShan 200 服务器 用户指南 (型号2280) 16.pdf",
+        "version": "16",
+        "total_lines": 682,
+        "estimated_words": 12500,
+        "table_count": 9,
+        "file_size_kb": 14.47,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["产品概述", "系统配置", "性能管理", "故障诊断"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_004",
+      "name": "TaiShan_安全信息",
+      "title": "TaiShan服务器安全信息",
+      "file_name": "04_TaiShan_安全信息.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\04_TaiShan_安全信息.md",
+      "category": "安全文档",
+      "subcategory": "安全注意事项",
+      "summary": "TaiShan服务器的安全和警告信息，包含产品使用中的危害识别、防护措施、操作规范等内容，用户必读。",
+      "keywords": ["安全", "警告", "危害", "防护", "注意事项"],
+      "tags": ["安全", "警告", "必读"],
+      "metadata": {
+        "source_pdf": "TaiShan 服务器 安全信息.pdf",
+        "version": "02",
+        "total_lines": 828,
+        "estimated_words": 15000,
+        "table_count": 15,
+        "file_size_kb": 25.35,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["安全声明", "危害识别", "防护措施", "操作规范"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_005",
+      "name": "计算产品_保修卡",
+      "title": "计算产品保修卡",
+      "file_name": "05_计算产品保修卡.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\05_计算产品保修卡.md",
+      "category": "服务文档",
+      "subcategory": "保修条款",
+      "summary": "华为计算产品的保修条款和服务保障说明，包含保修范围、服务方式、联系方式等内容。",
+      "keywords": ["保修", "服务", "条款", "计算产品", "保障"],
+      "tags": ["服务", "保修", "条款"],
+      "metadata": {
+        "source_pdf": "计算产品保修卡.pdf",
+        "version": "1.0",
+        "total_lines": 377,
+        "estimated_words": 7500,
+        "table_count": 6,
+        "file_size_kb": 12.26,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["保修范围", "服务方式", "联系方式"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_006",
+      "name": "华为服务器_操作系统安装指南",
+      "title": "华为服务器 操作系统安装指南",
+      "file_name": "06_华为服务器_操作系统安装指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\06_华为服务器_操作系统安装指南.md",
+      "category": "安装部署",
+      "subcategory": "系统部署",
+      "summary": "华为服务器上操作系统的安装和配置指南，涵盖Linux和Windows系统的安装方法、网络配置、存储配置等。",
+      "keywords": ["操作系统", "安装", "部署", "系统配置", "初始化"],
+      "tags": ["部署", "系统", "安装"],
+      "metadata": {
+        "source_pdf": "华为服务器 操作系统 安装指南 06.pdf",
+        "version": "06",
+        "total_lines": 596,
+        "estimated_words": 11000,
+        "table_count": 12,
+        "file_size_kb": 12.83,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["系统要求", "安装步骤", "网络配置", "存储配置"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_007",
+      "name": "TaiShan200_验收手册",
+      "title": "TaiShan 200 验收手册（型号2280）",
+      "file_name": "07_TaiShan200_验收手册_型号2280.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\07_TaiShan200_验收手册_型号2280.md",
+      "category": "验收测试",
+      "subcategory": "验收指南",
+      "summary": "TaiShan 200型号2280服务器的验收手册，包含验收前检查、功能测试、性能测试、问题处理等内容。",
+      "keywords": ["验收", "测试", "检查", "合格标准", "签收"],
+      "tags": ["验收", "测试", "质保"],
+      "metadata": {
+        "source_pdf": "TaiShan 200 验收手册 (型号2280) 05.pdf",
+        "version": "05",
+        "total_lines": 585,
+        "estimated_words": 10500,
+        "table_count": 10,
+        "file_size_kb": 13.91,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["验收前检查", "功能测试", "性能测试", "问题处理"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_008",
+      "name": "TaiShan_开局指导书",
+      "title": "TaiShan 机架服务器 开局指导书",
+      "file_name": "08_TaiShan_开局指导书.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\08_TaiShan_开局指导书.md",
+      "category": "部署指导",
+      "subcategory": "初期部署",
+      "summary": "TaiShan机架服务器的初期部署和开局指导，包含硬件安装、系统初始化、BIOS配置、操作系统部署等详细步骤。",
+      "keywords": ["开局", "初期部署", "配置", "指导", "系统"],
+      "tags": ["部署", "指导", "硬件"],
+      "metadata": {
+        "source_pdf": "TaiShan 机架服务器 开局指导书 07.pdf",
+        "version": "07",
+        "total_lines": 1261,
+        "estimated_words": 22000,
+        "table_count": 18,
+        "file_size_kb": 41.4,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["硬件安装", "系统初始化", "BIOS配置", "操作系统部署"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_009",
+      "name": "TaiShan_设备运行环境要求",
+      "title": "TaiShan 服务器 设备运行环境要求",
+      "file_name": "09_TaiShan_设备运行环境要求.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\09_TaiShan_设备运行环境要求.md",
+      "category": "环境要求",
+      "subcategory": "环境规范",
+      "summary": "TaiShan服务器的运行环境要求规范，包含温度、湿度、电源、冷却等环境参数和机房布置要求。",
+      "keywords": ["环境要求", "运行环境", "温度", "湿度", "电源"],
+      "tags": ["环境", "规范", "机房"],
+      "metadata": {
+        "source_pdf": "TaiShan 设备运行环境要求 01.pdf",
+        "version": "01",
+        "total_lines": 885,
+        "estimated_words": 16000,
+        "table_count": 16,
+        "file_size_kb": 41.17,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["环境参数", "电源要求", "冷却要求", "机房条件"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_010",
+      "name": "TaiShan200_维护与服务指南",
+      "title": "TaiShan 200 维护与服务指南",
+      "file_name": "10_TaiShan200_维护与服务指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\10_TaiShan200_维护与服务指南.md",
+      "category": "硬件维护",
+      "subcategory": "维护指南",
+      "summary": "最全面的TaiShan 200维护指南，涵盖日常维护、部件更换、故障排查、异常处理等全方位维护内容。",
+      "keywords": ["维护", "服务", "异常排查", "硬件维护", "故障排除"],
+      "tags": ["维护", "服务", "故障排查"],
+      "metadata": {
+        "source_pdf": "TaiShan 200 维护与服务指南 21.pdf",
+        "version": "21",
+        "total_lines": 4862,
+        "estimated_words": 85000,
+        "table_count": 45,
+        "file_size_kb": 153.09,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["日常维护", "部件更换", "故障排查", "异常处理"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_011",
+      "name": "TaiShan200_安全加固指南",
+      "title": "TaiShan 200 安全加固指南",
+      "file_name": "11_TaiShan200_安全加固指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\11_TaiShan200_安全加固指南.md",
+      "category": "安全加固",
+      "subcategory": "安全指南",
+      "summary": "TaiShan 200服务器的安全加固配置指南，包含密码策略、访问控制、审计日志、加密配置等安全措施。",
+      "keywords": ["安全加固", "安全配置", "访问控制", "加密", "审计"],
+      "tags": ["安全", "配置", "加固"],
+      "metadata": {
+        "source_pdf": "TaiShan 200 安全加固指南 01.pdf",
+        "version": "01",
+        "total_lines": 749,
+        "estimated_words": 13500,
+        "table_count": 14,
+        "file_size_kb": 33.53,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["密码策略", "访问控制", "审计日志", "加密配置"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_012",
+      "name": "TaiShan_故障处理",
+      "title": "TaiShan 服务器 故障处理",
+      "file_name": "12_TaiShan_故障处理.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\12_TaiShan_故障处理.md",
+      "category": "故障处理",
+      "subcategory": "故障指南",
+      "summary": "TaiShan服务器的故障处理和诊断指南，包含常见故障现象、诊断方法、排查步骤和解决方案。",
+      "keywords": ["故障处理", "诊断", "排查", "恢复", "修复"],
+      "tags": ["故障", "诊断", "排查"],
+      "metadata": {
+        "source_pdf": "TaiShan 服务器 故障处理 12.pdf",
+        "version": "12",
+        "total_lines": 962,
+        "estimated_words": 17500,
+        "table_count": 28,
+        "file_size_kb": 47.99,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["故障现象", "诊断方法", "排查步骤", "解决方案"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_013",
+      "name": "TaiShan_iBMC告警处理",
+      "title": "TaiShan 机架服务器 iBMC 告警处理",
+      "file_name": "13_TaiShan_iBMC告警处理.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\13_TaiShan_iBMC告警处理.md",
+      "category": "告警处理",
+      "subcategory": "告警指南",
+      "summary": "TaiShan机架服务器iBMC的告警处理指南，包含告警代码、告警含义、处理方法和事件管理。",
+      "keywords": ["iBMC", "告警", "告警代码", "处理方法", "事件"],
+      "tags": ["告警", "iBMC", "事件"],
+      "metadata": {
+        "source_pdf": "TaiShan 机架服务器 iBMC 告警处理 1.1.pdf",
+        "version": "1.1",
+        "total_lines": 379,
+        "estimated_words": 8500,
+        "table_count": 35,
+        "file_size_kb": 9.93,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["告警代码", "告警含义", "处理方法", "事件管理"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_014",
+      "name": "TaiShan_升级指导书",
+      "title": "TaiShan 机架服务器 升级指导书",
+      "file_name": "14_TaiShan_升级指导书.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\14_TaiShan_升级指导书.md",
+      "category": "升级维护",
+      "subcategory": "升级指南",
+      "summary": "TaiShan机架服务器的升级指导书，涵盖iBMC、BIOS、RAID卡等各个模块的固件升级方法和注意事项。",
+      "keywords": ["升级", "固件升级", "iBMC升级", "BIOS升级", "版本管理"],
+      "tags": ["升级", "维护", "版本"],
+      "metadata": {
+        "source_pdf": "TaiShan 机架服务器 升级指导书 26.pdf",
+        "version": "26",
+        "total_lines": 1045,
+        "estimated_words": 18500,
+        "table_count": 22,
+        "file_size_kb": 38.75,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["升级概述", "iBMC升级", "BIOS升级", "RAID升级"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_015",
+      "name": "鲲鹏服务器_维护宝典",
+      "title": "鲲鹏服务器维护宝典",
+      "file_name": "15_鲲鹏服务器维护宝典.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\15_鲲鹏服务器维护宝典.md",
+      "category": "维护宝典",
+      "subcategory": "维护参考",
+      "summary": "全面的鲲鹏服务器维护宝典，详细介绍CPU、内存、RAID、BIOS、iBMC、OS等各个模块的维护知识和最佳实践。",
+      "keywords": ["鲲鹏", "维护宝典", "CPU", "内存", "RAID", "BIOS", "iBMC"],
+      "tags": ["维护", "参考", "最佳实践"],
+      "metadata": {
+        "source_pdf": "鲲鹏服务器维护宝典 04.pdf",
+        "version": "04",
+        "total_lines": 2847,
+        "estimated_words": 50000,
+        "table_count": 67,
+        "file_size_kb": 92.45,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["CPU维护", "内存维护", "RAID维护", "BIOS维护", "iBMC维护"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_016",
+      "name": "TaiShan_BIOS参数参考",
+      "title": "TaiShan 服务器 BIOS 参数参考",
+      "file_name": "16_TaiShan_BIOS参数参考.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\16_TaiShan_BIOS参数参考.md",
+      "category": "参考文档",
+      "subcategory": "参数参考",
+      "summary": "TaiShan服务器BIOS参数的完整参考文档，详细说明所有BIOS设置选项、参数含义、配置建议。",
+      "keywords": ["BIOS", "参数参考", "系统配置", "鲲鹏920", "参数设置"],
+      "tags": ["参考", "BIOS", "配置"],
+      "metadata": {
+        "source_pdf": "TaiShan 服务器 BIOS 参数参考 28.pdf",
+        "version": "28",
+        "total_lines": 1856,
+        "estimated_words": 32000,
+        "table_count": 48,
+        "file_size_kb": 65.23,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["BIOS简介", "Main菜单", "Advanced菜单", "Boot菜单"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_017",
+      "name": "华为服务器_iBMC_SNMP接口参考",
+      "title": "华为服务器 iBMC SNMP 接口参考",
+      "file_name": "17_iBMC_SNMP接口参考.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\17_iBMC_SNMP接口参考.md",
+      "category": "参考文档",
+      "subcategory": "接口文档",
+      "summary": "iBMC SNMP接口的完整参考文档，包含MIB定义、SNMP对象、接口说明等内容，用于系统集成。",
+      "keywords": ["iBMC", "SNMP", "接口参考", "MIB", "远程管理"],
+      "tags": ["接口", "SNMP", "参考"],
+      "metadata": {
+        "source_pdf": "iBMC SNMP 接口参考 01.pdf",
+        "version": "01",
+        "total_lines": 645,
+        "estimated_words": 11000,
+        "table_count": 18,
+        "file_size_kb": 21.34,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["SNMP概述", "MIB定义", "SNMP对象", "接口说明"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_018",
+      "name": "华为服务器_iBMC_SNMP接口说明",
+      "title": "华为服务器 iBMC SNMP 接口说明书",
+      "file_name": "18_iBMC_SNMP接口说明.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\18_iBMC_SNMP接口说明.md",
+      "category": "参考文档",
+      "subcategory": "接口说明",
+      "summary": "iBMC SNMP接口的详细说明书，包含协议说明、接口配置、使用方法等内容，支持系统管理。",
+      "keywords": ["iBMC", "SNMP", "接口说明", "协议", "配置"],
+      "tags": ["接口", "说明书", "配置"],
+      "metadata": {
+        "source_pdf": "iBMC SNMP 接口说明书 01.pdf",
+        "version": "01",
+        "total_lines": 723,
+        "estimated_words": 12800,
+        "table_count": 21,
+        "file_size_kb": 24.56,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["协议说明", "接口配置", "使用方法", "常见问题"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_019",
+      "name": "TaiShan_iBMC_用户指南",
+      "title": "TaiShan 机架服务器 iBMC 用户指南",
+      "file_name": "19_TaiShan_iBMC用户指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\19_TaiShan_iBMC用户指南.md",
+      "category": "组件指南",
+      "subcategory": "用户指南",
+      "summary": "TaiShan机架服务器iBMC的完整用户指南，涵盖Web界面操作、CLI命令、安全管理、性能监控等内容。",
+      "keywords": ["iBMC", "用户指南", "管理界面", "Web界面", "CLI命令"],
+      "tags": ["指南", "iBMC", "管理"],
+      "metadata": {
+        "source_pdf": "TaiShan iBMC 用户指南 13.pdf",
+        "version": "13",
+        "total_lines": 1523,
+        "estimated_words": 27000,
+        "table_count": 35,
+        "file_size_kb": 52.67,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["产品概述", "Web界面", "CLI命令", "安全管理"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_020",
+      "name": "TM280_灵活IO卡_用户指南",
+      "title": "TM280 灵活IO卡 用户指南",
+      "file_name": "20_IO卡_用户指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\20_IO卡_用户指南.md",
+      "category": "硬件指南",
+      "subcategory": "用户指南",
+      "summary": "TM280灵活IO卡的用户指南，包含产品介绍、功能特性、安装配置、使用方法等内容。",
+      "keywords": ["IO卡", "TM280", "网络适配器", "用户指南", "功能特性"],
+      "tags": ["硬件", "IO卡", "指南"],
+      "metadata": {
+        "source_pdf": "TM280 灵活IO卡 用户指南 12.pdf",
+        "version": "12",
+        "total_lines": 586,
+        "estimated_words": 10200,
+        "table_count": 12,
+        "file_size_kb": 19.45,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["产品介绍", "功能特性", "安装配置", "使用方法"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    },
+    {
+      "id": "doc_021",
+      "name": "华为服务器_RAID控制卡_用户指南",
+      "title": "华为服务器 RAID控制卡 用户指南（Arm）",
+      "file_name": "21_RAID卡_用户指南.md",
+      "type": "document",
+      "source_type": "file_path",
+      "source_path": "D:\\usr\\百信公司项目\\pdf_to_kbase\\TaiShan-200服务器资料\\转换文档\\21_RAID卡_用户指南.md",
+      "category": "硬件指南",
+      "subcategory": "用户指南",
+      "summary": "华为服务器RAID控制卡的用户指南，包含RAID基础概念、卡的规格、配置方法、驱动和固件等内容。",
+      "keywords": ["RAID卡", "控制卡", "用户指南", "RAID配置", "存储管理"],
+      "tags": ["硬件", "RAID", "存储"],
+      "metadata": {
+        "source_pdf": "RAID控制卡 用户指南（Arm）14.pdf",
+        "version": "14",
+        "total_lines": 712,
+        "estimated_words": 12500,
+        "table_count": 24,
+        "file_size_kb": 26.89,
+        "created_date": "2026-02-28"
+      },
+      "main_sections": ["RAID概述", "产品规格", "配置说明", "驱动和固件"],
+      "retrieval_enabled": true,
+      "semantic_enabled": true
+    }
+  ],
+  "categories": [
+    {
+      "name": "产品信息",
+      "description": "产品介绍和概述",
+      "documents": ["doc_001"]
+    },
+    {
+      "name": "安装部署",
+      "description": "安装指南和部署文档",
+      "documents": ["doc_002", "doc_006"]
+    },
+    {
+      "name": "用户操作",
+      "description": "用户手册和操作指南",
+      "documents": ["doc_003"]
+    },
+    {
+      "name": "安全文档",
+      "description": "安全和警告信息",
+      "documents": ["doc_004"]
+    },
+    {
+      "name": "服务文档",
+      "description": "服务和保修条款",
+      "documents": ["doc_005"]
+    },
+    {
+      "name": "验收测试",
+      "description": "验收和测试指南",
+      "documents": ["doc_007"]
+    },
+    {
+      "name": "部署指导",
+      "description": "初期部署和开局指导",
+      "documents": ["doc_008"]
+    },
+    {
+      "name": "环境要求",
+      "description": "运行环境和机房要求",
+      "documents": ["doc_009"]
+    },
+    {
+      "name": "硬件维护",
+      "description": "维护和服务指南",
+      "documents": ["doc_010"]
+    },
+    {
+      "name": "安全加固",
+      "description": "安全加固指南",
+      "documents": ["doc_011"]
+    },
+    {
+      "name": "故障处理",
+      "description": "故障处理和诊断",
+      "documents": ["doc_012"]
+    },
+    {
+      "name": "告警处理",
+      "description": "告警和事件处理",
+      "documents": ["doc_013"]
+    },
+    {
+      "name": "升级维护",
+      "description": "升级和维护指导",
+      "documents": ["doc_014"]
+    },
+    {
+      "name": "维护宝典",
+      "description": "维护参考和最佳实践",
+      "documents": ["doc_015"]
+    },
+    {
+      "name": "参考文档",
+      "description": "技术参考文档",
+      "documents": ["doc_016", "doc_017", "doc_018"]
+    },
+    {
+      "name": "组件指南",
+      "description": "组件和模块指南",
+      "documents": ["doc_019"]
+    },
+    {
+      "name": "硬件指南",
+      "description": "硬件配件指南",
+      "documents": ["doc_020", "doc_021"]
+    }
+  ],
+  "retrieval_settings": {
+    "mode": "hybrid",
+    "top_k": 3,
+    "score_threshold": 0.5,
+    "chunk_size": 800,
+    "chunk_overlap": 50,
+    "embedding_model": "openai-embeddings",
+    "reranker_enabled": true,
+    "reranker_model": "bge-reranker-large"
+  },
+  "usage_instructions": {
+    "import_method": "直接导入Dify知识库",
+    "steps": [
+      "1. 在Dify中创建新数据集（Dataset）",
+      "2. 选择'文件'或'Web导入'方式",
+      "3. 上传转换文档/目录下的21个*.md文件",
+      "4. Dify会自动解析frontmatter和内容",
+      "5. 系统自动分块和向量化",
+      "6. 配置检索参数（top_k, threshold等）"
+    ],
+    "optimal_settings": {
+      "retrieval_mode": "混合搜索（关键词+向量）",
+      "top_k": 3,
+      "score_threshold": 0.5,
+      "chunk_size": "800 tokens",
+      "overlap": "50 tokens"
+    },
+    "expected_performance": {
+      "total_chunks": "~1200-1500个文本块",
+      "average_chunk_size": "~300 tokens",
+      "total_tokens": "~400-500K tokens",
+      "embedding_dimension": 1536
+    }
+  }
+}
